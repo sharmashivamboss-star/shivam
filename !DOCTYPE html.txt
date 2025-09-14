@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚩 84 महादेव यात्रा - उज्जैन 🚩</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid #ff9933;
+            border-radius: 10px;
+            background-color: #fff;
+        }
+
+        h1 {
+            color: #b22222;
+        }
+
+        .details {
+            font-size: 18px;
+            margin-top: 15px;
+        }
+
+        .contact {
+            margin-top: 25px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .call-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #ff9933;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .call-button:hover {
+            background-color: #e67e00;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚩 84 महादेव यात्रा - उज्जैन 🚩</h1>
+        <p class="details">
+            पावन श्रावण मास में आइए उज्जैन में 84 महादेव के दर्शन करें और पुण्य लाभ प्राप्त करें।
+            </p><br>
+            </div>
+            </body>
+            </html>
+            
